@@ -1,0 +1,750 @@
+{
+  "REV_1_01": [],
+  "REV_1_02": [
+    "Customer_Service_Returns|Positive"
+  ],
+  "REV_1_03": [
+    "Domain_Experience|Negative",
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "REV_1_04": [
+    "Delivery_Fulfillment|Neutral",
+    "Price_Value|Negative"
+  ],
+  "REV_1_05": [
+    "Domain_Experience|Negative"
+  ],
+  "REV_1_06": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "REV_1_07": [
+    "Domain_Experience|Negative"
+  ],
+  "REV_1_08": [
+    "Customer_Service_Returns|Negative",
+    "Delivery_Fulfillment|Negative"
+  ],
+  "REV_1_09": [
+    "Domain_Experience|Negative"
+  ],
+  "REV_1_10": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_1_11": [
+    "Customer_Service_Returns|Negative"
+  ],
+  "REV_2_12": [
+    "Delivery_Fulfillment|Negative",
+    "Price_Value|Negative"
+  ],
+  "REV_3_13": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_4_14": [
+    "Price_Value|Negative",
+    "Product_Performance_Usability|Negative"
+  ],
+  "REV_5_15": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_6_16": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "REV_7_17": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "REV_8_18": [],
+  "REV_9_19": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "REV_10_20": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "REV_1_21": [
+    "Product_Performance_Usability|Negative",
+    "Delivery_Fulfillment|Negative",
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "REV_2_22": [],
+  "REV_3_23": [],
+  "REV_4_24": [
+    "Product_Performance_Usability|Negative",
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "REV_5_25": [],
+  "REV_6_26": [
+    "Product_Condition_Quality|Negative",
+    "Delivery_Fulfillment|Negative"
+  ],
+  "REV_7_27": [],
+  "REV_8_28": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "REV_9_29": [
+    "Product_Performance_Usability|Negative",
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "REV_10_30": [
+    "Product_Performance_Usability|Negative",
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "CDS_2_01": [
+    "Customer_Service_Returns|Positive",
+    "Price_Value|Negative"
+  ],
+  "CDS_2_02": [
+    "Price_Value|Negative"
+  ],
+  "CDS_2_03": [
+    "Product_Performance_Usability|Negative",
+    "Customer_Service_Returns|Positive"
+  ],
+  "CDS_2_04": [],
+  "CDS_2_05": [],
+  "CDS_2_06": [],
+  "CDS_2_07": [],
+  "CDS_2_08": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "CDS_2_09": [
+    "Price_Value|Negative"
+  ],
+  "CDS_2_10": [
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "CDS_2_11": [
+    "Domain_Experience|Neutral"
+  ],
+  "CDS_2_12": [],
+  "CDS_2_13": [
+    "Customer_Service_Returns|Negative",
+    "Price_Value|Negative"
+  ],
+  "CDS_2_14": [
+    "Domain_Experience|Neutral"
+  ],
+  "CDS_2_15": [
+    "Delivery_Fulfillment|Negative",
+    "Product_Performance_Usability|Negative",
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "CDS_2_16": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "CDS_2_17": [],
+  "CDS_2_18": [],
+  "CDS_2_19": [
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "CDS_2_20": [
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "CDS_2_21": [],
+  "CDS_2_22": [],
+  "CDS_2_23": [],
+  "CDS_2_24": [],
+  "CDS_2_25": [
+    "Product_Performance_Usability|Negative",
+    "Price_Value|Negative"
+  ],
+  "CDS_2_26": [],
+  "CDS_2_27": [],
+  "CDS_2_28": [
+    "Price_Value|Negative"
+  ],
+  "CDS_2_29": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "CDS_2_30": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "CDS_3_01": [
+    "Delivery_Fulfillment|Negative",
+    "Product_Performance_Usability|Negative"
+  ],
+  "CDS_3_02": [
+    "Listing_Expectation_Compatibility|Negative",
+    "Customer_Service_Returns|Neutral"
+  ],
+  "CDS_3_03": [
+    "Domain_Experience|Neutral"
+  ],
+  "CDS_3_04": [
+    "Customer_Service_Returns|Neutral"
+  ],
+  "CDS_3_05": [
+    "Domain_Experience|Negative"
+  ],
+  "CDS_3_06": [
+    "Customer_Service_Returns|Neutral"
+  ],
+  "CDS_3_07": [],
+  "CDS_3_08": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_3_09": [
+    "Domain_Experience|Negative"
+  ],
+  "CDS_3_10": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "REV_3_11": [
+    "Domain_Experience|Positive",
+    "Listing_Expectation_Compatibility|Neutral"
+  ],
+  "REV_3_12": [],
+  "REV_3_14": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "REV_3_15": [],
+  "REV_3_16": [
+    "Customer_Service_Returns|Negative"
+  ],
+  "REV_3_17": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_3_18": [],
+  "REV_3_19": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_3_20": [
+    "Domain_Experience|Negative"
+  ],
+  "REV_3_21": [],
+  "REV_3_22": [],
+  "REV_3_24": [],
+  "REV_3_25": [],
+  "REV_3_26": [],
+  "REV_3_27": [],
+  "REV_3_28": [
+    "Listing_Expectation_Compatibility|Neutral",
+    "Delivery_Fulfillment|Neutral"
+  ],
+  "REV_3_29": [
+    "Delivery_Fulfillment|Neutral"
+  ],
+  "REV_3_30": [],
+  "REV_4_04": [
+    "Delivery_Fulfillment|Neutral",
+    "Product_Condition_Quality|Negative"
+  ],
+  "REV_4_05": [],
+  "REV_4_06": [],
+  "REV_4_07": [],
+  "REV_4_08": [
+    "Listing_Expectation_Compatibility|Positive"
+  ],
+  "REV_4_09": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "CDS_4_11": [
+    "Domain_Experience|Positive",
+    "Customer_Service_Returns|Neutral"
+  ],
+  "CDS_4_12": [
+    "Customer_Service_Returns|Positive",
+    "Listing_Expectation_Compatibility|Positive"
+  ],
+  "CDS_4_13": [],
+  "CDS_4_14": [
+    "Domain_Experience|Positive",
+    "Product_Performance_Usability|Positive"
+  ],
+  "CDS_4_15": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_4_16": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_4_17": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "CDS_4_18": [
+    "Customer_Service_Returns|Positive"
+  ],
+  "CDS_4_19": [
+    "Price_Value|Positive"
+  ],
+  "CDS_4_20": [
+    "Domain_Experience|Positive",
+    "Product_Performance_Usability|Positive"
+  ],
+  "CDS_4_21": [
+    "Domain_Experience|Neutral"
+  ],
+  "CDS_4_22": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_4_23": [],
+  "CDS_4_24": [
+    "Customer_Service_Returns|Positive",
+    "Domain_Experience|Positive"
+  ],
+  "CDS_4_25": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_4_26": [
+    "Price_Value|Negative"
+  ],
+  "CDS_4_27": [],
+  "CDS_4_28": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "CDS_4_29": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_4_30": [
+    "Domain_Experience|Negative"
+  ],
+  "CDS_5_01": [
+    "Domain_Experience|Positive",
+    "Customer_Service_Returns|Positive"
+  ],
+  "CDS_5_02": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_5_03": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_5_04": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_5_05": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_5_06": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_5_07": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_5_08": [],
+  "CDS_5_09": [
+    "Domain_Experience|Positive"
+  ],
+  "CDS_5_10": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_5_11": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_5_12": [
+    "Customer_Service_Returns|Positive"
+  ],
+  "REV_5_13": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_5_14": [
+    "Product_Performance_Usability|Positive",
+    "Domain_Experience|Positive"
+  ],
+  "REV_5_16": [],
+  "REV_5_17": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_5_18": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_5_19": [
+    "Domain_Experience|Positive"
+  ],
+  "REV_5_20": [
+    "Listing_Expectation_Compatibility|Positive"
+  ],
+  "REV_5_21": [],
+  "REV_5_22": [],
+  "REV_5_23": [],
+  "REV_5_24": [],
+  "REV_5_26": [],
+  "REV_5_27": [],
+  "REV_5_28": [],
+  "REV_5_29": [],
+  "REV_5_30": [
+    "Delivery_Fulfillment|Neutral",
+    "Product_Condition_Quality|Neutral"
+  ],
+  "GRO_1_01": [
+    "Product_Performance_Usability|Negative",
+    "Price_Value|Negative"
+  ],
+  "GRO_1_02": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_1_03": [],
+  "GRO_1_04": [
+    "Delivery_Fulfillment|Negative"
+  ],
+  "GRO_1_05": [
+    "Delivery_Fulfillment|Negative"
+  ],
+  "GRO_1_06": [
+    "Domain_Experience|Negative"
+  ],
+  "GRO_1_07": [
+    "Customer_Service_Returns|Negative"
+  ],
+  "GRO_1_08": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_1_09": [],
+  "GRO_1_10": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_1_11": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_1_12": [],
+  "GRO_1_13": [
+    "Product_Condition_Quality|Negative",
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "GRO_1_14": [],
+  "GRO_1_15": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_1_16": [
+    "Domain_Experience|Negative"
+  ],
+  "GRO_1_17": [
+    "Customer_Service_Returns|Negative"
+  ],
+  "GRO_1_18": [
+    "Product_Performance_Usability|Negative",
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_1_19": [
+    "Domain_Experience|Negative"
+  ],
+  "GRO_1_20": [
+    "Domain_Experience|Negative"
+  ],
+  "GRO_1_21": [],
+  "GRO_1_22": [
+    "Delivery_Fulfillment|Negative"
+  ],
+  "GRO_1_23": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_1_24": [
+    "Domain_Experience|Negative"
+  ],
+  "GRO_1_25": [],
+  "GRO_1_26": [
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "GRO_1_27": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_1_28": [],
+  "GRO_1_29": [
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "GRO_1_30": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_2_01": [
+    "Delivery_Fulfillment|Neutral",
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_02": [
+    "Domain_Experience|Negative",
+    "Price_Value|Negative"
+  ],
+  "GRO_2_03": [],
+  "GRO_2_04": [
+    "Domain_Experience|Negative"
+  ],
+  "GRO_2_05": [
+    "Domain_Experience|Negative"
+  ],
+  "GRO_2_06": [],
+  "GRO_2_07": [],
+  "GRO_2_08": [
+    "Domain_Experience|Negative"
+  ],
+  "GRO_2_09": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_10": [
+    "Price_Value|Negative"
+  ],
+  "GRO_2_11": [],
+  "GRO_2_12": [],
+  "GRO_2_13": [
+    "Product_Condition_Quality|Negative",
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_14": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_15": [],
+  "GRO_2_16": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_17": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_18": [
+    "Delivery_Fulfillment|Negative"
+  ],
+  "GRO_2_19": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_20": [
+    "Price_Value|Negative"
+  ],
+  "GRO_2_21": [
+    "Delivery_Fulfillment|Negative",
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_2_22": [],
+  "GRO_2_23": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_24": [
+    "Packaging_Presentation|Negative"
+  ],
+  "GRO_2_25": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_26": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_27": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_28": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_2_29": [
+    "Price_Value|Negative"
+  ],
+  "GRO_2_30": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_3_01": [],
+  "GRO_3_02": [],
+  "GRO_3_03": [],
+  "GRO_3_04": [],
+  "GRO_3_05": [],
+  "GRO_3_06": [],
+  "GRO_3_07": [],
+  "GRO_3_08": [],
+  "GRO_3_09": [],
+  "GRO_3_10": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_3_11": [],
+  "GRO_3_12": [],
+  "GRO_3_13": [],
+  "GRO_3_14": [],
+  "GRO_3_15": [],
+  "GRO_3_16": [],
+  "GRO_3_17": [],
+  "GRO_3_18": [],
+  "GRO_3_19": [],
+  "GRO_3_20": [
+    "Price_Value|Negative"
+  ],
+  "GRO_3_21": [],
+  "GRO_3_22": [
+    "Delivery_Fulfillment|Negative",
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_3_23": [
+    "Customer_Service_Returns|Negative",
+    "Price_Value|Negative"
+  ],
+  "GRO_3_24": [
+    "Domain_Experience|Positive",
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_3_25": [
+    "Price_Value|Negative"
+  ],
+  "GRO_3_26": [],
+  "GRO_3_27": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_3_28": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_3_29": [
+    "Packaging_Presentation|Negative",
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_3_30": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_4_01": [
+    "Customer_Service_Returns|Positive",
+    "Price_Value|Positive"
+  ],
+  "GRO_4_02": [],
+  "GRO_4_03": [
+    "Product_Performance_Usability|Neutral"
+  ],
+  "GRO_4_04": [
+    "Listing_Expectation_Compatibility|Positive"
+  ],
+  "GRO_4_05": [],
+  "GRO_4_06": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_4_07": [
+    "Product_Performance_Usability|Negative"
+  ],
+  "GRO_4_08": [],
+  "GRO_4_09": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_4_10": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_4_11": [],
+  "GRO_4_12": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_4_13": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_4_14": [
+    "Delivery_Fulfillment|Neutral",
+    "Listing_Expectation_Compatibility|Positive"
+  ],
+  "GRO_4_15": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_4_16": [
+    "Domain_Experience|Positive",
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_4_17": [
+    "Product_Condition_Quality|Negative"
+  ],
+  "GRO_4_18": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_4_19": [
+    "Price_Value|Positive"
+  ],
+  "GRO_4_20": [
+    "Price_Value|Positive"
+  ],
+  "GRO_4_21": [
+    "Domain_Experience|Positive",
+    "Price_Value|Negative"
+  ],
+  "GRO_4_22": [],
+  "GRO_4_23": [
+    "Domain_Experience|Positive",
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_4_24": [
+    "Customer_Service_Returns|Neutral"
+  ],
+  "GRO_4_25": [],
+  "GRO_4_26": [],
+  "GRO_4_27": [
+    "Listing_Expectation_Compatibility|Negative"
+  ],
+  "GRO_4_28": [
+    "Domain_Experience|Positive",
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_4_29": [],
+  "GRO_4_30": [
+    "Price_Value|Negative"
+  ],
+  "GRO_5_01": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_5_02": [
+    "Delivery_Fulfillment|Positive",
+    "Price_Value|Positive"
+  ],
+  "GRO_5_03": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_5_04": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_5_05": [
+    "Listing_Expectation_Compatibility|Positive"
+  ],
+  "GRO_5_06": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_5_07": [
+    "Price_Value|Positive"
+  ],
+  "GRO_5_08": [
+    "Domain_Experience|Neutral"
+  ],
+  "GRO_5_09": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_5_10": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_5_11": [
+    "Product_Performance_Usability|Positive",
+    "Delivery_Fulfillment|Positive"
+  ],
+  "GRO_5_12": [
+    "Domain_Experience|Positive",
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_5_13": [
+    "Product_Performance_Usability|Positive",
+    "Price_Value|Neutral"
+  ],
+  "GRO_5_14": [],
+  "GRO_5_15": [
+    "Customer_Service_Returns|Positive"
+  ],
+  "GRO_5_16": [
+    "Listing_Expectation_Compatibility|Positive"
+  ],
+  "GRO_5_17": [
+    "Customer_Service_Returns|Positive"
+  ],
+  "GRO_5_18": [
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_5_19": [
+    "Product_Performance_Usability|Positive",
+    "Price_Value|Positive"
+  ],
+  "GRO_5_20": [
+    "Domain_Experience|Positive",
+    "Product_Performance_Usability|Positive"
+  ],
+  "GRO_5_21": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_5_22": [
+    "Customer_Service_Returns|Positive"
+  ],
+  "GRO_5_23": [],
+  "GRO_5_24": [
+    "Domain_Experience|Positive",
+    "Listing_Expectation_Compatibility|Positive"
+  ],
+  "GRO_5_25": [
+    "Domain_Experience|Positive",
+    "Price_Value|Positive"
+  ],
+  "GRO_5_26": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_5_27": [],
+  "GRO_5_28": [],
+  "GRO_5_29": [
+    "Domain_Experience|Positive"
+  ],
+  "GRO_5_30": [
+    "Delivery_Fulfillment|Positive",
+    "Packaging_Presentation|Positive"
+  ]
+}

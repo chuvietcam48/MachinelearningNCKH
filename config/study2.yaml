@@ -1,0 +1,41 @@
+# config/study2.yaml
+# Causal Uplift (Study 2) Configuration
+# Master Plan Final — Section 5.1
+
+seed: 42
+n_splits: 5
+n_bootstrap: 500
+
+# Base learner (LightGBM) fixed hyperparameters
+lightgbm:
+  n_estimators: 100
+  max_depth: 5
+  learning_rate: 0.05
+  num_leaves: 31
+  min_child_samples: 20
+  subsample: 0.8
+  colsample_bytree: 0.8
+  random_state: 42
+  n_jobs: -1
+  verbose: -1
+
+# Causal Forest DML parameters
+causal_forest:
+  n_estimators: 40
+  max_depth: 5
+  min_samples_leaf: 50
+  random_state: 42
+  n_jobs: 1
+
+# Datasets and propensity scores
+datasets:
+  hillstrom:
+    path: "data/raw/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv"
+    propensity_mens: 0.50
+    propensity_womens: 0.50
+    propensity_combined: 0.6667
+  x5:
+    propensity: 0.50
+  criteo:
+    propensity: 0.85
+    subsample_size: 300000
