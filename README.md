@@ -82,6 +82,73 @@ pip install -r requirements.txt
 
 ---
 
+## 🧪 Running the Separate Studies 1–4 Pipeline
+
+> **Scope:** The numbered Studies 1–4 below are the JOItmC research workflows under `scripts/`, `src/study3/`, and `outputs/study1`–`outputs/study4`. They are **separate from** the DSIT 2026 replication steps at the top of this README and from the E0–E4 experiment plan in `experiments/00_master_plan.md`.
+
+### Environment and data prerequisites
+
+Run commands from the repository root. Python 3.10 or later and Git are required. The repository's `requirements.txt` is a broad, pinned environment inventory; it does not currently declare `econml`, which the Study 2 causal-forest implementation imports. If it is missing, install a release compatible with the pinned scikit-learn version in a dedicated environment, then run `python -m pip check`. Do not add API credentials to Git or to this README.
+
+```powershell
+# Windows PowerShell, from the cloned repository directory
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python --version
+```
+
+On macOS/Linux, activate with `source .venv/bin/activate`. For development checks, install `requirements-dev.txt` instead of `requirements.txt` (it includes the latter plus notebook/test tools). A fresh full installation and the complete four-study suite have not been verified as a single clean-environment run; use a dedicated environment and review each study's prerequisites below.
+
+The empirical market datasets used by Studies 1 and 3 are expected at `data/raw/Online Retail.xlsx`, `data/raw/ta_feng_all_months_merged.csv`, and `data/raw/cdnow.csv`. Study 2 additionally uses the checked-in Hillstrom data, X5 RetailHero data/cache, and Criteo data/cache. If its Criteo cache is unavailable, the loader downloads the full source archive before building the 300,000-row cache; allow network access, time, and disk space. Study 4's frozen analyses use existing cohort/annotation artifacts; new Gemini annotation is optional, requires a valid provider key and network access, and is not required for the frozen-artifact runs described here.
+
+### Run order and commands
+
+The dependency order for refreshed outputs is **Study 2 → Study 1 → Study 3**. Study 1 requires Study 2's `outputs/study2/causal_params.json`; Study 3 uses those calibration anchors when present. Study 4 is independent. Check the output file timestamps and run logs before treating an existing result as current.
+
+1. **Study 2 — causal uplift.** Runs S/T/X/DR learners and causal forest on Hillstrom, X5, and Criteo, then writes causal calibration parameters used downstream. Ensure the `econml` causal-forest dependency is available and compatible before starting. Criteo may require a large download. This command rewrites `outputs/study2/run_log.txt` and result files, so preserve existing outputs first.
+
+  ```powershell
+  # Only if econml is absent, and only after checking compatibility with scikit-learn
+  python -m pip install econml
+  python -m pip check
+  python scripts/run_study2_full.py
+  ```
+
+2. **Study 1 — empirical retention decisions.** Requires a complete, current Study 2 output. The final runner archives files from `outputs/study1/` into `outputs/_prev/study1_legacy_versions/`; if a same-named archive file already exists it is replaced. Back up both directories before running.
+
+  ```powershell
+  python scripts/run_study1_final.py
+  ```
+
+3. **Study 3 — semi-synthetic regret.** Uses the three Study 1 market datasets and Study 2 anchors; frozen Study 1 decision rules and market statistics are optional inputs with source-code fallbacks. The runner's default is **10 iterations** and writes to the existing Study 3 output paths. The current checked-in result artifacts represent **20 iterations**, so do not run the default command over them if those results must be preserved. There is no verified command-line option for setting 20 iterations; the callable is `run_study3_pipeline(n_iterations=...)` in `src/study3/study3_runner.py`. Run an intentional new analysis only after backing up or isolating `outputs/study3/`.
+
+  ```powershell
+  python -c "from src.study3.study3_runner import run_study3_pipeline; run_study3_pipeline(n_iterations=20)"
+  ```
+
+4. **Study 4 — semantic, annotation, and power analyses.** There is no verified single command that rebuilds every Study 4 cohort, annotation, and analysis end-to-end. The existing category noise-power analysis can be rerun only when `outputs/study4/eligible_cohort_Grocery_and_Gourmet_Food.parquet` and `outputs/study4/eligible_cohort_CDs_and_Vinyl.parquet` are present. It overwrites the power result JSON files. This is a **33-Gaussian-noise-feature null-power check**, not an evaluation of actual LLM semantic descriptors.
+
+  ```powershell
+  python scripts/run_study4_power_check.py
+  ```
+
+  For the separate frozen DSIT Table IV ablation, use `python scripts/ablation_harrell_cluster_bootstrap.py`; this is not a full Study 4 rerun. Do not start new LLM annotation unless provider credentials, quota, and data handling have been checked.
+
+### Current status snapshot (checked 2026-12-28)
+
+This is the state of the artifacts currently in the repository, **not** a claim that all four studies have been rerun from a clean environment. Recheck timestamps after every run.
+
+| Study | Current artifact evidence | Status / next action |
+|---|---|---|
+| **1** | Latest completed extension report is dated 2026-12-16 and documents 14 rolling-origin snapshots, SHAP, and 1,000-round CRN Monte Carlo. The unified `run_study1_final.py` runner is newer, but has no matching completion output. | Substantial earlier results exist; the newest locked runner is **not verified as run**. Back up prior outputs, complete Study 2 first, then run and confirm the new log/result files. |
+| **2** | `outputs/study2/run_log.txt` was last written 2026-12-28 and ends during Hillstrom `womens_vs_control` / `spend`; the saved `causal_params.json` is dated 2026-11-15. The current log does not show completion of all Hillstrom branches, X5, and Criteo. | **Latest run incomplete; saved calibration is stale relative to that run.** Resolve/verify dependencies, rerun, and confirm the runner reaches its completion message and refreshes the result files before using them downstream. |
+| **3** | `outputs/study3/regret_tables.csv` and `study3_results.json` are dated 2026-11-09; the result table contains 5,040 rows across iterations 0–19. The runner defaults to 10 iterations, and its summary describes the older design. | Existing 20-iteration results are present, but the code/summary defaults do not match them. Preserve them before any rerun and document the chosen iteration count. |
+| **4** | `study4_results.json` is dated 2026-11-08, the summary 2026-11-04, and the combined noise-power file 2026-10-04. Fixed-taxonomy Amazon equivalence does not fit wholly inside the stated ±0.03 interval; the original-parquet Amazon cohort does. Olist has few test events and a wide interval. | Existing analyses are mixed and older than Study 1/2 work. Noise-power results are null simulations, not evidence for actual LLM descriptor value. No single turnkey full-study rerun is verified. |
+
+Useful status files include `outputs/study1/study1_extensions_v4_summary.md`, `outputs/study2/run_log.txt`, `outputs/study2/study2_summary.md`, `outputs/study3/study3_summary.md`, and `outputs/study4/study4_summary.md`. Inspect logs and file timestamps rather than relying on a summary alone.
+
 ## 📂 Project Structure
 
 ```
